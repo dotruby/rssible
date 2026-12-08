@@ -4,7 +4,14 @@
     <title>RSS Feed - energieforschung</title>
     <description>Automatically generated RSS feed from energieforschung spider</description>
     <language>de</language>
-    <lastBuildDate>Mon, 07 Dec 2026 04:05:45 </lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 04:05:06 </lastBuildDate>
+    <item>
+      <title>Einreichungsstichtage für Projektideen: Auswahlrunden dreimal pro Jahr</title>
+      <link>https://www.energieforschung.de/de/aktuelles/news/einreichungsstichtage-projektideen-auswahlrunden-dreimal-pro-jahr-energieforschungsprogramm</link>
+      <description>Die Einreichungsstichtage ab 2027 stehen jetzt fest: Sie gelten für alle Förderschwerpunkte der Förderbekanntmachung zur angewandten Energieforschung.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://www.energieforschung.de/de/aktuelles/news/einreichungsstichtage-projektideen-auswahlrunden-dreimal-pro-jahr-energieforschungsprogramm</guid>
+    </item>
     <item>
       <title>Neue Fördermöglichkeiten für „Reallabore der Energiewende“</title>
       <link>https://www.energieforschung.de/de/aktuelles/news/neue-foerdermoeglichkeiten-reallabore-der-energiewende</link>
@@ -67,13 +74,6 @@
       <description>Im Interview erzählt Dr.-Ing. Heiko Ranzau über die Entwicklung eines KI-Agenten, mit dem sich industrielle Kälteversorgungsanlagen steuern lassen.</description>
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
       <guid>https://www.energieforschung.de/de/aktuelles/interviews/steuerung-kaelteversorgungsanlagen-industrie-einsparpotenzial-ki-start-up-etalytics</guid>
-    </item>
-    <item>
-      <title>Erster grüner Wasserstoff aus dem Energiepark Bad Lauchstädt</title>
-      <link>https://www.energieforschung.de/de/aktuelles/news/reallabor-energiepark-bad-lauchstaedt</link>
-      <description>Im Energiepark Bad Lauchstädt hat die Wasserstofferzeugung begonnen. Die Elektrolyseanlage hat erstmals grünen Wasserstoff geliefert.</description>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://www.energieforschung.de/de/aktuelles/news/reallabor-energiepark-bad-lauchstaedt</guid>
     </item>
   </channel>
 </rss>
