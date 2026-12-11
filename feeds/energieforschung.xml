@@ -4,20 +4,34 @@
     <title>RSS Feed - energieforschung</title>
     <description>Automatically generated RSS feed from energieforschung spider</description>
     <language>de</language>
-    <lastBuildDate>Thu, 10 Dec 2026 04:05:54 </lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 04:06:08 </lastBuildDate>
+    <item>
+      <title>Die „Herkulesbadewanne“: Kassel baut einen der weltweit größten Wärmespeicher</title>
+      <link>https://www.energieforschung.de/de/aktuelles/news/die-herkulesbadewanne-kassel-baut-einen-der-weltweit-groessten-waermespeicher</link>
+      <description>Im Reallabor der Energiewende RelaKS entsteht in Kassel ein Erdbeckenspeicher, der die überschüssige Abwärme einer ganzen Großstadt aufbewaren soll.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://www.energieforschung.de/de/aktuelles/news/die-herkulesbadewanne-kassel-baut-einen-der-weltweit-groessten-waermespeicher</guid>
+    </item>
+    <item>
+      <title>Intelligente Sensorsysteme erhöhen Sicherheit und senken Kosten</title>
+      <link>https://www.energieforschung.de/de/aktuelles/news/intelligente-sensorsysteme-erhoehen-sicherheit-und-senken-kosten</link>
+      <description>Die Forschenden des Projekts HyMeAS entwickeln eine zielgenaue Sensorik und passgenaue Sicherheitskonzepte für verschiedene Wasserstoff-Anwendungen.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://www.energieforschung.de/de/aktuelles/news/intelligente-sensorsysteme-erhoehen-sicherheit-und-senken-kosten</guid>
+    </item>
+    <item>
+      <title>Vier Projekte arbeiten gemeinsam für mehr Effizienz in Fernwärmenetzen</title>
+      <link>https://www.energieforschung.de/de/aktuelles/news/projekte-fuer-mehr-effizienz-fernwaermenetze</link>
+      <description>Der neu gegründete thematische Verbund „Sekundärseitige Fernwärmeoptimierung“ hat dabei vor allem die Wärmeversorgung auf der Gebäudeseite im Visier.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://www.energieforschung.de/de/aktuelles/news/projekte-fuer-mehr-effizienz-fernwaermenetze</guid>
+    </item>
     <item>
       <title>Einreichungsstichtage für Projektideen: Auswahlrunden dreimal pro Jahr</title>
       <link>https://www.energieforschung.de/de/aktuelles/news/einreichungsstichtage-projektideen-auswahlrunden-dreimal-pro-jahr-energieforschungsprogramm</link>
       <description>Die Einreichungsstichtage ab 2027 stehen jetzt fest: Sie gelten für alle Förderschwerpunkte der Förderbekanntmachung zur angewandten Energieforschung.</description>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://www.energieforschung.de/de/aktuelles/news/einreichungsstichtage-projektideen-auswahlrunden-dreimal-pro-jahr-energieforschungsprogramm</guid>
-    </item>
-    <item>
-      <title>Vier Projekte arbeiten gemeinsam für mehr Effizienz in Fernwärmenetzen</title>
-      <link>https://www.energieforschung.de/de/aktuelles/news/projekte-fuer-mehr-effizienz-fernwaermenetze</link>
-      <description>Der neu gegründete thematische Verbund "Sekundärseitige Fernwärmeoptimierung" hat dabei vor allem die Wärmeversorgung auf Gebäudeseite im Visier.</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://www.energieforschung.de/de/aktuelles/news/projekte-fuer-mehr-effizienz-fernwaermenetze</guid>
     </item>
     <item>
       <title>Neue Fördermöglichkeiten für „Reallabore der Energiewende“</title>
@@ -60,20 +74,6 @@
       <description>Der vom BMWE unterstützte Förderaufruf Demonstrationsvorhaben für eine klimaneutrale industrielle Prozesswärme ist jetzt veröffentlicht.</description>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
       <guid>https://www.energieforschung.de/de/aktuelles/news/bmwe-foerdert-innovative-technologien-klimaneutrale-prozesswaerme</guid>
-    </item>
-    <item>
-      <title>Forschende untersuchen geothermisches Potenzial in Berlin und Parchim</title>
-      <link>https://www.energieforschung.de/de/aktuelles/news/geothermie-potenzial-berlin-parchim-explorationsinitiative-geo4berlin-decarbpch</link>
-      <description>Die Explorationsinitiative Geothermie fördert Projekte für einen beschleunigten Ausbau der Tiefengeothermie. Zwei Vorhaben sind kürzlich gestartet.</description>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://www.energieforschung.de/de/aktuelles/news/geothermie-potenzial-berlin-parchim-explorationsinitiative-geo4berlin-decarbpch</guid>
-    </item>
-    <item>
-      <title>Energiedatenökosystem schafft den Sprung in den Praxisbetrieb</title>
-      <link>https://www.energieforschung.de/de/aktuelles/news/energiedatenoekosystem-praxisbetrieb</link>
-      <description>Im Projekt energy data-X haben verschiedene Marktakteure ein Datenökosystem für die Energiewirtschaft entwickelt.</description>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://www.energieforschung.de/de/aktuelles/news/energiedatenoekosystem-praxisbetrieb</guid>
     </item>
   </channel>
 </rss>
