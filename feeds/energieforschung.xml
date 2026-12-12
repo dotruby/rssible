@@ -4,7 +4,21 @@
     <title>RSS Feed - energieforschung</title>
     <description>Automatically generated RSS feed from energieforschung spider</description>
     <language>de</language>
-    <lastBuildDate>Fri, 11 Dec 2026 04:06:08 </lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 04:06:06 </lastBuildDate>
+    <item>
+      <title>Forschungsprojekt GIGA-M schließt seismische Messungen in und um München ab</title>
+      <link>https://www.energieforschung.de/de/aktuelles/news/potenzial-tiefengeothermie-seismik-messkampagne-muenchen-waermeversorgung-projekt-giga-m</link>
+      <description>Nach rund drei Monaten hat das Forschungsteam die aktive Messphase der Seismik des Projekts GIGA-M abgeschlossen. Jetzt beginnt die Datenauswertung.</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://www.energieforschung.de/de/aktuelles/news/potenzial-tiefengeothermie-seismik-messkampagne-muenchen-waermeversorgung-projekt-giga-m</guid>
+    </item>
+    <item>
+      <title>H2-Partnerdialoge liefern Impulse für die nächste Phase</title>
+      <link>https://www.energieforschung.de/de/aktuelles/news/wasserstoff-partnerdialoge-impulse-technologie-roadmap</link>
+      <description>Rund 130 Teilnehmende haben bei drei Partnerdialogen in Berlin und Frankfurt ihre Expertise in die Technologie-Roadmap Wasserstoff eingebracht.</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://www.energieforschung.de/de/aktuelles/news/wasserstoff-partnerdialoge-impulse-technologie-roadmap</guid>
+    </item>
     <item>
       <title>Die „Herkulesbadewanne“: Kassel baut einen der weltweit größten Wärmespeicher</title>
       <link>https://www.energieforschung.de/de/aktuelles/news/die-herkulesbadewanne-kassel-baut-einen-der-weltweit-groessten-waermespeicher</link>
@@ -60,20 +74,6 @@
       <description>Sechs Projektteams sind in die erste Phase der vorkommerziellen Auftragsvergabe (PCP) „DSO Toolkit“ gestartet.</description>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
       <guid>https://www.energieforschung.de/de/aktuelles/news/sechs-projekte-starten-entwicklung-digitaler-werkzeuge-verteilnetze</guid>
-    </item>
-    <item>
-      <title>Ammoniak und Wasserstoff: Forschende entwickeln Retrofitkonzepte für Motorenkraftwerke</title>
-      <link>https://www.energieforschung.de/de/aktuelles/news/retrofitkonzepte-motorenkraftwerke-ammoniak-wasserstoff-hydromonia</link>
-      <description>Das HydroMonia-Projektteam untersucht, wie sich große Gasmotoren mit möglichst geringem Aufwand auf diese Brennstoffe umrüsten lassen.</description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://www.energieforschung.de/de/aktuelles/news/retrofitkonzepte-motorenkraftwerke-ammoniak-wasserstoff-hydromonia</guid>
-    </item>
-    <item>
-      <title>BMWE fördert innovative Technologien für klimaneutrale Prozesswärme</title>
-      <link>https://www.energieforschung.de/de/aktuelles/news/bmwe-foerdert-innovative-technologien-klimaneutrale-prozesswaerme</link>
-      <description>Der vom BMWE unterstützte Förderaufruf Demonstrationsvorhaben für eine klimaneutrale industrielle Prozesswärme ist jetzt veröffentlicht.</description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://www.energieforschung.de/de/aktuelles/news/bmwe-foerdert-innovative-technologien-klimaneutrale-prozesswaerme</guid>
     </item>
   </channel>
 </rss>
