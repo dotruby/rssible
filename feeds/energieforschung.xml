@@ -4,7 +4,14 @@
     <title>RSS Feed - energieforschung</title>
     <description>Automatically generated RSS feed from energieforschung spider</description>
     <language>de</language>
-    <lastBuildDate>Tue, 15 Dec 2026 04:05:59 </lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:04:43 </lastBuildDate>
+    <item>
+      <title>Vom Handwerksbetrieb bis zum Fernwärmenetz: Wie KI die Arbeit effizienter macht</title>
+      <link>https://www.energieforschung.de/de/aktuelles/projekteinblicke/vom-handwerksbetrieb-bis-fernwaermenetz-ki-arbeit-effizienter</link>
+      <description>Der Einsatz von KI in Energiesystemen ermöglicht die Antizipation von Engpässen, bevor Defizite entstehen können.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://www.energieforschung.de/de/aktuelles/projekteinblicke/vom-handwerksbetrieb-bis-fernwaermenetz-ki-arbeit-effizienter</guid>
+    </item>
     <item>
       <title>Forschungsprojekt GIGA-M schließt seismische Messungen in und um München ab</title>
       <link>https://www.energieforschung.de/de/aktuelles/news/potenzial-tiefengeothermie-seismik-messkampagne-muenchen-waermeversorgung-projekt-giga-m</link>
@@ -67,13 +74,6 @@
       <description>Forschungsnetzwerk Industrie und Gewerbe: Wie innovative Technologien schneller in die Praxis gelangen, diskutierten Fachleute in einem Workshop.</description>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       <guid>https://www.energieforschung.de/de/aktuelles/news/industrielle-prozesswaerme-forschungsnetzwerk</guid>
-    </item>
-    <item>
-      <title>Sechs Projekte starten Entwicklung digitaler Werkzeuge für Verteilnetze</title>
-      <link>https://www.energieforschung.de/de/aktuelles/news/sechs-projekte-starten-entwicklung-digitaler-werkzeuge-verteilnetze</link>
-      <description>Sechs Projektteams sind in die erste Phase der vorkommerziellen Auftragsvergabe (PCP) „DSO Toolkit“ gestartet.</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://www.energieforschung.de/de/aktuelles/news/sechs-projekte-starten-entwicklung-digitaler-werkzeuge-verteilnetze</guid>
     </item>
   </channel>
 </rss>
