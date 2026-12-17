@@ -4,7 +4,14 @@
     <title>RSS Feed - energieforschung</title>
     <description>Automatically generated RSS feed from energieforschung spider</description>
     <language>de</language>
-    <lastBuildDate>Wed, 16 Dec 2026 04:04:43 </lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 04:04:51 </lastBuildDate>
+    <item>
+      <title>„Fakten allein reichen für gute Klimakommunikation nicht aus“</title>
+      <link>https://www.energieforschung.de/de/aktuelles/interviews/klimakommunikation-energiewende-gesellschaft-soedermann</link>
+      <description>Im Interview erklärt Eva Söderman, welche Rolle Vertrauen, gemeinsame Werte und die Lebensrealität des Gegenübers für gute Klimakommunikation spielen.</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://www.energieforschung.de/de/aktuelles/interviews/klimakommunikation-energiewende-gesellschaft-soedermann</guid>
+    </item>
     <item>
       <title>Vom Handwerksbetrieb bis zum Fernwärmenetz: Wie KI die Arbeit effizienter macht</title>
       <link>https://www.energieforschung.de/de/aktuelles/projekteinblicke/vom-handwerksbetrieb-bis-fernwaermenetz-ki-arbeit-effizienter</link>
@@ -67,13 +74,6 @@
       <description>Ein Hintergrundpapier aus dem Projekt MENTOR identifiziert die Einflussfaktoren und leitet Steuerungsmöglichkeiten für einen effizienten Ausbau ab.</description>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <guid>https://www.energieforschung.de/de/aktuelles/news/hintergrundpapier-faktoren-stromertrag-windflaechen</guid>
-    </item>
-    <item>
-      <title>Industrielle Prozesswärme: Vom Labor in den Betrieb</title>
-      <link>https://www.energieforschung.de/de/aktuelles/news/industrielle-prozesswaerme-forschungsnetzwerk</link>
-      <description>Forschungsnetzwerk Industrie und Gewerbe: Wie innovative Technologien schneller in die Praxis gelangen, diskutierten Fachleute in einem Workshop.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://www.energieforschung.de/de/aktuelles/news/industrielle-prozesswaerme-forschungsnetzwerk</guid>
     </item>
   </channel>
 </rss>
