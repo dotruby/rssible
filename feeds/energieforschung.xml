@@ -4,7 +4,14 @@
     <title>RSS Feed - energieforschung</title>
     <description>Automatically generated RSS feed from energieforschung spider</description>
     <language>de</language>
-    <lastBuildDate>Fri, 18 Dec 2026 04:04:42 </lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 04:04:45 </lastBuildDate>
+    <item>
+      <title>Erste Tiefengeothermie-Anlage in Hamburg startet Wärmelieferung</title>
+      <link>https://www.energieforschung.de/de/aktuelles/news/reallabor-energiewende-iw3-geothermie-anlage-waerme-tiefengeothermie-hamburg-wilhelmsburg</link>
+      <description>Haushalte im Hamburger Stadtteil Wilhelmsburg werden ab sofort klimafreundlich mit Wärme versorgt. Möglich macht das eine neue Geothermieanlage.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://www.energieforschung.de/de/aktuelles/news/reallabor-energiewende-iw3-geothermie-anlage-waerme-tiefengeothermie-hamburg-wilhelmsburg</guid>
+    </item>
     <item>
       <title>„Fakten allein reichen für gute Klimakommunikation nicht aus“</title>
       <link>https://www.energieforschung.de/de/aktuelles/interviews/klimakommunikation-energiewende-gesellschaft-soedermann</link>
@@ -67,13 +74,6 @@
       <description>Das BMWE hat eine Konkretisierung der Grundlinien zum Förderkonzept „Reallabore der Energiewende“ veröffentlicht.</description>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <guid>https://www.energieforschung.de/de/aktuelles/news/neue-foerdermoeglichkeiten-reallabore-der-energiewende</guid>
-    </item>
-    <item>
-      <title>Welche Faktoren den Stromertrag von ausgewiesenen Windflächen bestimmen</title>
-      <link>https://www.energieforschung.de/de/aktuelles/news/hintergrundpapier-faktoren-stromertrag-windflaechen</link>
-      <description>Ein Hintergrundpapier aus dem Projekt MENTOR identifiziert die Einflussfaktoren und leitet Steuerungsmöglichkeiten für einen effizienten Ausbau ab.</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://www.energieforschung.de/de/aktuelles/news/hintergrundpapier-faktoren-stromertrag-windflaechen</guid>
     </item>
   </channel>
 </rss>
